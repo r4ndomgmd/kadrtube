@@ -1,19 +1,6 @@
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from pathlib import Path
 import socket, sqlite3, json, secrets, hashlib, hmac, webbrowser, urllib.parse
-import os
-import io
-import cloudinary
-import cloudinary.uploader
-
-cloudinary.config(
-
-    cloud.name=os.environ.get("CLOUDINARY_CLOUD_NAME"), 
-
-    api_key=os.environ.get("CLOUDINARY_API_KEY"),
-
-    api_secret=os.environ.get("CLOUDINARY_API_SECRET")
-)
 
 root = Path(__file__).resolve().parent
 PORT = 8000
